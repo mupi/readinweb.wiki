@@ -21,7 +21,8 @@ E também deve-se atualizar com o do banco de dados, as seguintes tabelas:
 # Definir nome do título do servidor
 Para definir o nome do título do servidor, deve-se editar o arquivo `/path/to/tomcat/sakai/default.sakai.properties`.
 
-# Autoredirecionamento da url padrao (para ir para /portal automaticamente).
+# Autoredirecionamento da url padrao
+Para ir para /portal automaticamente.
 Deve ser alterado o `conf/server.xml` para tornar isso possível. Para isso, deve desligar antes o servidor e adicionar a seguinte linha de código no arquivo de configuração.
 
         <Valve className="org.apache.catalina.valves.AccessLogValve" directory="logs"
