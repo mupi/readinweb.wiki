@@ -217,3 +217,7 @@ Faça o mesmo para o riwskinassets. Renomeie para `defaultskin` e `neoskin` e tr
 
     /path/to/tomcat/webapps/portal-render/vm/defaultskin
     /path/to/tomcat/webapps/portal-render/vm/neoskin
+
+## Bibliografia
+[Maven Build and Deploy (2.x - 3.x)](https://confluence.sakaiproject.org/pages/viewpage.action?pageId=82249316)
+[wget command for Oracle](https://gist.github.com/scottvrosenthal/11187116
