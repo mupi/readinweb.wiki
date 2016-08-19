@@ -217,11 +217,3 @@ Faça o mesmo para o riwskinassets. Renomeie para `defaultskin` e `neoskin` e tr
 
     /path/to/tomcat/webapps/portal-render/vm/defaultskin
     /path/to/tomcat/webapps/portal-render/vm/neoskin
-
-## Tamanho do Scrol
-Para arrumar o tamanho do scroll que fica pequeno nas páginas ReadInWeb e ReadInWeb Admin, deve-se fazer uma substituição de arquivo pelo que está no servidor da Unicamp. 
-Para isso, deve ser feito o donwload do arquivo e depois fazer a substituição.
-
-    wget http://readinweb.cel.unicamp.br/library/js/headscripts.js
-    rm headscripts.js /path/to/tomcat/webapps/library/js/headscript.js
-    mv headscripts.js /path/to/tomcat/webapps/library/js/
