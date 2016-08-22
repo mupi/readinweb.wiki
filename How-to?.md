@@ -1,3 +1,34 @@
+**Table of Contents**  *generated with [DocToc](http://doctoc.herokuapp.com/)*
+
+- [Como criar uma turma?](#)
+- [Como acessar uma turma?](#)
+- [Como acessar informações de uma turma?](#)
+- [Como adicionar palavras no campo Palavras-função?](#)
+- [Como adicionar palavras no campo Glossário?](#)
+- [Como editar palavras na Palavra-função?](#)
+- [Como editar palavras no Glossário?](#)
+- [Como excluir palavras na Palavra-função?](#)
+- [Como excluir palavras no Glossário?](#)
+- [Como adicionar uma atividade?](#)
+- [Como editar uma atividade?](#)
+- [Como excluir uma atividade?](#)
+- [Como adicionar uma questão?](#)
+- [Como editar uma questão?](#)
+- [Como excluir uma questão?](#)
+- [Como alterar as informações de cadastro na plataforma?](#)
+- [Como enviar avisos aos alunos?](#)
+- [Como reutilizar o mesmo aviso entre diferentes turmas?](#)
+- [Como enviar mensagem para todos alunos ao mesmo tempo?](#)
+- [Como enviar mensagem privada aos alunos?](#)
+- [Como exportar a lista de alunos?](#)
+- [Como ler e analisar cada justificativa?](#)
+- [Como verificar o histórico de bloqueios e justificativas de cada aluno?](#)
+- [Como verificar quantos alunos estão bloqueados?](#)
+- [Como verificar se há novas justificativas enviadas?](#)
+- [Como compartilhar eventos com os alunos no calendário?](#)
+- [Como reutilizar o mesmo calendário entre diferentes turmas?](#)
+- [Como visualizar o calendário de todas as turmas ao mesmo tempo?](#)
+
 #Como criar uma turma?
 
 Para criar uma turma utilizando a ferramenta Read in Web deve-se:
