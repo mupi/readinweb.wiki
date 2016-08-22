@@ -151,7 +151,7 @@ Você pode excluir as palavras salvas em glossário. Para excluir
 
 ![](https://raw.githubusercontent.com/mupi/readinweb-docs/master/images-wiki/editar_glossario.png)
 
-# Como adicionar um exercício?
+# Como adicionar uma atividade?
 
 Dentro de cada atividade do curso, você possui espaço para inserir: o texto, o texto de pré-leitura, as questões e o dicionário (com uma divisão de glossário e palavras função).
 
@@ -160,7 +160,7 @@ Dentro de cada atividade do curso, você possui espaço para inserir: o texto, o
 
 1. Nesta página, estão os cursos já criados dentro da plataforma. Para editá-lo, clique em **Editar conteúdo**.
 
-1. Escolha a atividade em que deseja adicionar um novo exercício clicando em **LISTA DE MÓDULOS** e selecionando a atividade desejada.![](https://raw.githubusercontent.com/mupi/readinweb-docs/master/images-wiki/seleciona_modulos.png)
+1. Escolha o módulo em que deseja adicionar uma novo atividade clicando em **LISTA DE MÓDULOS** e selecionando o módulo desejado.![](https://raw.githubusercontent.com/mupi/readinweb-docs/master/images-wiki/seleciona_modulos.png)
 
 1. Clique no botão Nova atividade
 
@@ -173,13 +173,26 @@ Para editar uma atividade:
 
 1. Nesta página, estão os cursos já criados dentro da plataforma. Para editá-lo, clique em **Editar conteúdo**.
 
-1. Escolha a atividade em que deseja editar clicando em **LISTA DE MÓDULOS** e selecionando a atividade desejada.![](https://raw.githubusercontent.com/mupi/readinweb-docs/master/images-wiki/seleciona_modulos.png)
+1. Escolha o módulo em que deseja adicionar uma novo atividade clicando em **LISTA DE MÓDULOS** e selecionando o módulo desejado.![](https://raw.githubusercontent.com/mupi/readinweb-docs/master/images-wiki/seleciona_modulos.png)
 
 1. Edite a atividade.
 
-1. Quando finalizar, clique em **Salvar Questão**.
+1. Quando finalizar, clique em **Salvar**.
 
 ![](https://raw.githubusercontent.com/mupi/readinweb-docs/master/images-wiki/editar_atividade.png)
+
+# Como excluir uma atividade?
+
+Para excluir uma atividade:
+
+1. No menu superior azul, selecione **Curso Read in Web**
+![](https://raw.githubusercontent.com/mupi/readinweb-docs/master/images-wiki/criar_turma.png)
+
+1. Nesta página, estão os cursos já criados dentro da plataforma. Para editá-lo, clique em **Editar conteúdo**.
+
+1. Escolha o módulo em que deseja excluir uma atividade clicando em **LISTA DE MÓDULOS** e selecionando o módulo desejado.![](https://raw.githubusercontent.com/mupi/readinweb-docs/master/images-wiki/seleciona_modulos.png)
+
+1. Clique em **Excluir**.
 
 # Como adicionar uma questão?
 
@@ -216,6 +229,21 @@ Para editar uma questão:
 
 ![](https://raw.githubusercontent.com/mupi/readinweb-docs/master/images/edit-question.png)
 
+# Como excluir uma questão?
+
+Para excluir uma questão:
+
+1. No menu superior azul, selecione **Curso Read in Web**
+![](https://raw.githubusercontent.com/mupi/readinweb-docs/master/images-wiki/criar_turma.png)
+
+1. Nesta página, estão os cursos já criados dentro da plataforma. Para editá-lo, clique em **Editar conteúdo**.
+
+1. Escolha a atividade em que deseja excluir uma questão clicando em **LISTA DE MÓDULOS** e selecionando a atividade desejada.![](https://raw.githubusercontent.com/mupi/readinweb-docs/master/images-wiki/seleciona_modulos.png)
+
+1. Escolha a questão que deseja excluir através do menu numérico de questões e clique em **Excluir**.
+
+![](https://raw.githubusercontent.com/mupi/readinweb-docs/master/images/edit-question.png)
+
 # Como alterar as informações de cadastro na plataforma?
 
 Para alterar suas informações de cadastro na plataforma tais como nome, senha e e-mail:
@@ -236,7 +264,7 @@ Para alterar suas informações de cadastro na plataforma tais como nome, senha 
 
 Através da ferramenta de Avisos, você, como professor, pode enviar avisos aos alunos de todas as turmas. 
 
-1. No menu superior azul, selecione a turma desejada à qual você desejar enviar o aviso:
+1. No menu superior azul, selecione a turma à qual você deseja enviar o aviso:
 ![](https://raw.githubusercontent.com/mupi/readinweb-docs/master/images-wiki/acessar_turma.png)
 
 1. Clique no menu **Avisos**, localizado ao lado esquerdo da tela.
@@ -257,11 +285,28 @@ Observações:
 * Não é possível enviar avisos para apenas uma pessoa, mas sim, para toda turma.
 * Os avisos serão exibidos na área **Meu Site** de cada aluno.
 
+# Como reutilizar o mesmo aviso entre diferentes turmas?
+
+Através da ferramenta de avisos, você, como professor, pode reutilizar os avisos enviados a uma turma para outra, caso seja necessário. Para isso:
+
+1. No menu superior azul, selecione a turma à qual você deseja **adicionar** os avisos:
+![](https://raw.githubusercontent.com/mupi/readinweb-docs/master/images-wiki/acessar_turma.png)
+
+1. Clique no menu **Avisos**, localizado ao lado esquerdo da tela.
+
+1. Clique no botão **Compartilhar**.
+
+1. Selecione a turma da qual você deseja copiar os avisos.
+
+1. Clique em **Salvar**.
+
+Verifique então, no botão **Avisos**, se todos foram copiados.
+
 # Como enviar mensagem para todos alunos ao mesmo tempo?
 
 Você pode enviar mensagens a **todos os alunos de uma turma** ao mesmo tempo através da plataforma. Estas mensagens aparecerão na área do aluno dentro curso e também serão enviadas para o email que ele cadastrou. Para enviar uma mensagem:
 
-1. No menu superior azul, selecione a turma desejada à qual você desejar enviar a mensagem:
+1. No menu superior azul, selecione a turma à qual você deseja enviar a mensagem:
 ![](https://raw.githubusercontent.com/mupi/readinweb-docs/master/images-wiki/acessar_turma.png)
 
 1. Clique no menu **Mensagens**, localizado ao lado esquerdo da tela.
@@ -280,7 +325,8 @@ Você pode enviar mensagens a **todos os alunos de uma turma** ao mesmo tempo at
 
 Você pode enviar mensagens privadas aos alunos através da plataforma. Estas mensagens aparecerão na área do aluno dentro curso e também serão enviadas para o email que ele cadastrou. Para enviar uma mensagem:
 
-1. Selecione a turma em que o aluno está matriculado clicando no código da turma na barra superior azul.
+1. No menu superior azul, selecione a turma à qual você deseja enviar a mensagem:
+![](https://raw.githubusercontent.com/mupi/readinweb-docs/master/images-wiki/acessar_turma.png)
 
 1. Clique no menu **Mensagens**, localizado ao lado esquerdo da tela.
 
@@ -293,3 +339,137 @@ Você pode enviar mensagens privadas aos alunos através da plataforma. Estas me
 1. Ao finalizar, clique no botão **Enviar** localizado no fim da tela.
 
 ![](https://raw.githubusercontent.com/mupi/readinweb-docs/master/images-wiki/mensagem_mp.png)
+
+# Como exportar a lista de alunos?
+
+É possível exportar a lista de alunos de cada classe para um arquivo em formato de planilha e extensão *.xls*. Para isso:
+
+1. No menu superior azul, selecione a turma em que você deseja exportar a lista:
+![](https://raw.githubusercontent.com/mupi/readinweb-docs/master/images-wiki/acessar_turma.png)
+
+1. Clique no menu **Participantes**, localizado ao lado esquerdo da tela.
+
+1. Clique no botão **Exportar**.
+![](https://raw.githubusercontent.com/mupi/readinweb-docs/master/images-wiki/exportar_participantes.png)
+
+Automaticamente será gerado o arquivo de extensão *.xls* para que você salve onde desejar.
+
+# Como ler e analisar cada justificativa?
+
+Para ler e analisar as novas justificativas enviadas pelos alunos:
+ 
+1. Selecione a turma em que você deseja verificar clicando no código da turma na barra superior azul.
+![](https://raw.githubusercontent.com/mupi/readinweb-docs/master/images-wiki/acessar_turma.png)
+
+1. Clique no menu **Curso Read in Web**, localizado ao lado esquerdo da tela.
+
+1. Clique no botão **JUSTIFICATIVA** localizado na barra superior.
+
+1. No campo **Novas justificativas e justificativas com novas mensagens**, estarão as justificativas a serem avaliadas. Clique no botão **Avaliar** para acessar cada justificativa.![](https://raw.githubusercontent.com/mupi/readinweb-docs/master/images/request.png)
+
+1. Na tela da justificativa, o professor pode tomar as seguintes ações:
+  * **Recusar**: ao clicar neste botão, a justificativa não será aceita e o aluno continuará bloqueado.
+  * **Aceitar**: ao clicar neste botão, a justificativa será aceita e o aluno poderá acessar o curso novamente.
+  * **Enviar uma mensagem**: aqui será enviada uma mensagem para o aluno (ele verá na tela dele de justificativas). Este recurso pode ser utilizado por exemplo para pedir mais informações ao aluno sobre a não realização das atividades.
+  * Por fim, o professor pode apenas ler as mensagens e clicar em qualquer outro menu para sair desta tela. Ou seja, em outro momento ele analisará aquele bloqueio.
+
+**Tela do professor**:
+![](https://raw.githubusercontent.com/mupi/readinweb-docs/master/images/request-view.png)
+
+**Tela do aluno**:
+![](https://raw.githubusercontent.com/mupi/readinweb-docs/master/images/student-request-view.png)
+
+# Como verificar o histórico de bloqueios e justificativas de cada aluno?
+
+Para verificar o histórico de bloqueios e justificativas de cada aluno em uma turma:
+
+1. Selecione a turma em que você deseja verificar clicando no código da turma na barra superior azul.
+![](https://raw.githubusercontent.com/mupi/readinweb-docs/master/images-wiki/acessar_turma.png)
+
+1. Clique no menu **Curso Read in Web**, localizado ao lado esquerdo da tela.
+
+1. Clique no botão **TURMA** localizado na barra superior.
+
+1. No campo **Alunos matriculados**, estarão todos os alunos da turma. Para acessar cada aluno, basta clicar sobre seu nome.![](https://raw.githubusercontent.com/mupi/readinweb-docs/master/images/student-history.png)
+
+1. Após clicar sobre o nome do aluno, você encontrará todo o histórico de bloqueios e justificativas do aluno. ![](https://raw.githubusercontent.com/mupi/readinweb-docs/master/images/student-history-page.png)
+
+# Como verificar quantos alunos estão bloqueados?
+
+Ao acessar a turma, você consegue visualizar quais alunos estão bloqueados. Para isso:
+
+1. Selecione a turma em que você deseja verificar clicando no código da turma na barra superior azul.
+![](https://raw.githubusercontent.com/mupi/readinweb-docs/master/images-wiki/acessar_turma.png)
+
+1. Clique no menu **Curso Read in Web**, localizado ao lado esquerdo da tela.
+
+1. Clique no botão **TURMA** localizado na barra superior.
+
+A lista da turma será exibida e os alunos bloqueados são aqueles que estão marcados com uma faixa vermelha, conforme a imagem a seguir:
+
+![](https://raw.githubusercontent.com/mupi/readinweb-docs/master/images/blocked.png)
+
+# Como verificar se há novas justificativas enviadas?
+
+Para verificar se há novas justificativas enviadas pelos alunos:
+
+1. Selecione a turma em que você deseja verificar clicando no código da turma na barra superior azul.
+![](https://raw.githubusercontent.com/mupi/readinweb-docs/master/images-wiki/acessar_turma.png)
+
+1. Clique no menu **Curso Read in Web**, localizado ao lado esquerdo da tela.
+
+1. Clique no botão **JUSTIFICATIVA** localizado na barra superior.
+
+As novas justificativas estão disponíveis no campo **Novas justificativas e justificativas com novas mensagens**, conforme a imagem a seguir:
+
+![](https://raw.githubusercontent.com/mupi/readinweb-docs/master/images/student-request.png)
+
+# Como compartilhar eventos com os alunos no calendário?
+
+Através da ferramenta de calendário, você, como professor, pode inserir eventos e compartilhar com uma turma:
+
+1. Selecione a turma na barra superior azul.
+![](https://raw.githubusercontent.com/mupi/readinweb-docs/master/images-wiki/acessar_turma.png)
+
+1. Clique no menu **Cronograma**, localizado ao lado esquerdo da tela.
+
+1. Clique no botão **Adicionar** e preencha os seguintes campos:
+ * Título do evento
+ * Data e horários
+ * Descrição na caixa de edição (este campo não é obrigatório)
+ * Tipo de evento (o próprio Sakai oferece uma lista para você escolher)
+ * Adicionar anexos: caso você desejar
+ 
+1. Quando finalizadas as alterações, clique em **Salvar Evento**.
+
+Observações:
+
+* Cada turma tem seu próprio calendário e somente o professor consegue ver os calendários de mais de uma turma.
+
+* Não é possível compartilhar eventos com apenas uma pessoa, mas sim, com toda turma.
+
+# Como reutilizar o mesmo calendário entre diferentes turmas?
+
+Através da ferramenta de calendário, você, como professor, pode reutilizar o calendário de uma turma para outra, caso seja necessário. Para isso:
+
+1. Selecione a turma à qual você deseja **adicionar** o calendário na barra superior azul.
+![](https://raw.githubusercontent.com/mupi/readinweb-docs/master/images-wiki/acessar_turma.png)
+
+1. Clique no menu **Cronograma**, localizado ao lado esquerdo da tela.
+
+1. Clique no botão **Compartilhar**.
+
+1. Selecione a turma da qual você deseja copiar o calendário.
+1. Clique em **Salvar**.
+
+Verifique então, no botão **Cronograma**, se o calendário foi copiado.
+
+# Como visualizar o calendário de todas as turmas ao mesmo tempo?
+
+Através da ferramenta de calendário, você, como professor, pode ter uma visão consolidada do calendário de todas as turmas. Para isso:
+
+1. Clique no botão **Meu Site**.
+
+1. Clique no menu **Cronograma**, localizado ao lado esquerdo da tela. Na visualização desta página, estão exibidos todos os eventos de todas as turmas com as quais você possui relação: 
+
+![](https://raw.githubusercontent.com/mupi/readinweb-docs/master/images/calendar.png)
