@@ -1,6 +1,4 @@
-**Table of Contents**  *generated with [DocToc](http://doctoc.herokuapp.com/)*
-
-- [Como criar uma turma?](#)
+- [Como criar uma turma?](#como-criar-uma-turma)
 - [Como acessar uma turma?](#)
 - [Como acessar informações de uma turma?](#)
 - [Como adicionar palavras no campo Palavras-função?](#)
