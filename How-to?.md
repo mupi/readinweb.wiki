@@ -46,11 +46,9 @@ Dentro de cada atividade do curso, você pode inserir palavras na área de Palav
 
 1. Na aba Palavras Função, preencha os campos com a palavra e seu significado.
 
-1. Quando finalizar, clique na palavra **Salvar**.
-
 ![](https://raw.githubusercontent.com/mupi/readinweb-docs/master/images-wiki/palavra_funcao.png)
 
-# Como adicionar palavras no Glossário?
+#Como adicionar palavras no campo Glossário?
 
 Dentro de cada atividade do curso, você pode inserir palavras na área de Glossário. Para adicionar:
 
@@ -59,15 +57,57 @@ Dentro de cada atividade do curso, você pode inserir palavras na área de Gloss
 
 1. Nesta página, estão os cursos já criados dentro da plataforma. Para editá-lo, clique em **Editar conteúdo**.
 
-1. Escolha a atividade em que deseja adicionar uma palavra-função clicando em **LISTA DE MÓDULOS** e selecionando a atividade desejada.![](https://raw.githubusercontent.com/mupi/readinweb-docs/master/images-wiki/seleciona_modulos.png)
+1. Escolha a atividade em que deseja adicionar um glossário clicando em **LISTA DE MÓDULOS** e selecionando a atividade desejada.![](https://raw.githubusercontent.com/mupi/readinweb-docs/master/images-wiki/seleciona_modulos.png)
 
-1. Clique na aba **Dicionário**. 
+1. Clique na aba **Dicionário**.
 
-1. Na aba glossário, preencha os campos com a palavra e seu significado.
+1. Preencha os campos com a palavra e seu significado.
 
 1. Quando finalizar, clique na palavra **Salvar**.
 
 ![](https://raw.githubusercontent.com/mupi/readinweb-docs/master/images-wiki/glossario.png)
+
+# Como editar palavras na Palavra-função?
+
+Você pode editar as palavras salvas em Palavra-função. Para editar
+
+1. No menu superior azul, selecione **Curso Read in Web**
+![](https://raw.githubusercontent.com/mupi/readinweb-docs/master/images-wiki/criar_turma.png)
+
+1. Nesta página, estão os cursos já criados dentro da plataforma. Para editá-lo, clique em **Editar conteúdo**.
+
+1. Escolha a atividade em que deseja editar uma palavra-função clicando em **LISTA DE MÓDULOS** e selecionando a atividade desejada.![](https://raw.githubusercontent.com/mupi/readinweb-docs/master/images-wiki/seleciona_modulos.png)
+
+1. Clique na aba **Palavras Função**.
+
+1. Clique no ícone de configuração localizado após a palavra que você deseja editar dentre todas que estão listadas.
+
+![](https://raw.githubusercontent.com/mupi/readinweb-docs/master/images-wiki/preeditar_palavra.png)
+
+1. Quando finalizar, clique no ícone azul para salvar.
+
+![](https://raw.githubusercontent.com/mupi/readinweb-docs/master/images-wiki/editar_palavra.png)
+
+# Como editar palavras no Glossário?
+
+Você pode editar as palavras salvas em glossário. Para editar
+
+1. No menu superior azul, selecione **Curso Read in Web**
+![](https://raw.githubusercontent.com/mupi/readinweb-docs/master/images-wiki/criar_turma.png)
+
+1. Nesta página, estão os cursos já criados dentro da plataforma. Para editá-lo, clique em **Editar conteúdo**.
+
+1. Escolha a atividade em que deseja editar uma palavra clicando em **LISTA DE MÓDULOS** e selecionando a atividade desejada.![](https://raw.githubusercontent.com/mupi/readinweb-docs/master/images-wiki/seleciona_modulos.png)
+
+1. Clique na aba **Dicionário**. 
+
+1. Clique no ícone de configuração localizado após a palavra que você deseja editar dentre todas que estão listadas.
+
+![](https://raw.githubusercontent.com/mupi/readinweb-docs/master/images-wiki/preeditar_glossario.png)
+
+1. Quando finalizar, clique no ícone azul para salvar.
+
+![](https://raw.githubusercontent.com/mupi/readinweb-docs/master/images-wiki/editar_glossario.png)
 
 # Como adicionar um exercício?
 
@@ -78,11 +118,11 @@ Dentro de cada atividade do curso, você possui espaço para inserir: o texto, o
 
 1. Nesta página, estão os cursos já criados dentro da plataforma. Para editá-lo, clique em **Editar conteúdo**.
 
-1. Escolha a atividade em que deseja adicionar uma palavra-função clicando em **LISTA DE MÓDULOS** e selecionando a atividade desejada.![](https://raw.githubusercontent.com/mupi/readinweb-docs/master/images-wiki/seleciona_modulos.png)
+1. Escolha a atividade em que deseja adicionar um novo exercício clicando em **LISTA DE MÓDULOS** e selecionando a atividade desejada.![](https://raw.githubusercontent.com/mupi/readinweb-docs/master/images-wiki/seleciona_modulos.png)
 
 1. Clique no botão Nova atividade
 
-# Como adicionar um exercício?
+# Como adicionar uma questão?
 
 Dentro de cada atividade do curso, você pode inserir questões referentes ao entendimento da leitura. Para adicionar:
 
@@ -91,7 +131,7 @@ Dentro de cada atividade do curso, você pode inserir questões referentes ao en
 
 1. Nesta página, estão os cursos já criados dentro da plataforma. Para editá-lo, clique em **Editar conteúdo**.
 
-1. Escolha a atividade em que deseja adicionar uma palavra-função clicando em **LISTA DE MÓDULOS** e selecionando a atividade desejada.![](https://raw.githubusercontent.com/mupi/readinweb-docs/master/images-wiki/seleciona_modulos.png)
+1. Escolha a atividade em que deseja adicionar uma nova questão clicando em **LISTA DE MÓDULOS** e selecionando a atividade desejada.![](https://raw.githubusercontent.com/mupi/readinweb-docs/master/images-wiki/seleciona_modulos.png)
 
 1. Clique no botão **Nova questão**.
 
