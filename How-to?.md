@@ -151,7 +151,6 @@ Você pode excluir as palavras salvas em glossário. Para excluir
 
 ![](https://raw.githubusercontent.com/mupi/readinweb-docs/master/images-wiki/editar_glossario.png)
 
-
 # Como adicionar um exercício?
 
 Dentro de cada atividade do curso, você possui espaço para inserir: o texto, o texto de pré-leitura, as questões e o dicionário (com uma divisão de glossário e palavras função).
@@ -164,6 +163,23 @@ Dentro de cada atividade do curso, você possui espaço para inserir: o texto, o
 1. Escolha a atividade em que deseja adicionar um novo exercício clicando em **LISTA DE MÓDULOS** e selecionando a atividade desejada.![](https://raw.githubusercontent.com/mupi/readinweb-docs/master/images-wiki/seleciona_modulos.png)
 
 1. Clique no botão Nova atividade
+
+# Como editar uma atividade?
+
+Para editar uma atividade:
+
+1. No menu superior azul, selecione **Curso Read in Web**
+![](https://raw.githubusercontent.com/mupi/readinweb-docs/master/images-wiki/criar_turma.png)
+
+1. Nesta página, estão os cursos já criados dentro da plataforma. Para editá-lo, clique em **Editar conteúdo**.
+
+1. Escolha a atividade em que deseja editar clicando em **LISTA DE MÓDULOS** e selecionando a atividade desejada.![](https://raw.githubusercontent.com/mupi/readinweb-docs/master/images-wiki/seleciona_modulos.png)
+
+1. Edite a atividade.
+
+1. Quando finalizar, clique em **Salvar Questão**.
+
+![](https://raw.githubusercontent.com/mupi/readinweb-docs/master/images-wiki/editar_atividade.png)
 
 # Como adicionar uma questão?
 
@@ -183,6 +199,22 @@ Dentro de cada atividade do curso, você pode inserir questões referentes ao en
   * **Enunciado**: texto de enunciado da questão. 
   * **Resposta sugerida**: texto de resposta sugerida a ser exibido para o aluno como ponto de comparação com sua resposta.
 ![](https://raw.githubusercontent.com/mupi/readinweb-docs/master/images/add-question.png)
+
+# Como editar uma questão?
+
+Para editar uma questão:
+
+1. No menu superior azul, selecione **Curso Read in Web**
+![](https://raw.githubusercontent.com/mupi/readinweb-docs/master/images-wiki/criar_turma.png)
+
+1. Nesta página, estão os cursos já criados dentro da plataforma. Para editá-lo, clique em **Editar conteúdo**.
+
+1. Escolha a atividade em que deseja editar uma questão clicando em **LISTA DE MÓDULOS** e selecionando a atividade desejada.![](https://raw.githubusercontent.com/mupi/readinweb-docs/master/images-wiki/seleciona_modulos.png)
+
+1. Escolha a questão que deseja editar através do menu numérico de questões e edite os campos desejados.
+1. Quando finalizar, clique em **Salvar Questão**.
+
+![](https://raw.githubusercontent.com/mupi/readinweb-docs/master/images/edit-question.png)
 
 # Como alterar as informações de cadastro na plataforma?
 
@@ -261,4 +293,3 @@ Você pode enviar mensagens privadas aos alunos através da plataforma. Estas me
 1. Ao finalizar, clique no botão **Enviar** localizado no fim da tela.
 
 ![](https://raw.githubusercontent.com/mupi/readinweb-docs/master/images-wiki/mensagem_mp.png)
-
