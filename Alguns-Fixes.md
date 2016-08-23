@@ -17,6 +17,7 @@ E também deve-se atualizar com o do banco de dados, as seguintes tabelas:
 
     readinweb_exercises
     readinweb_activities
+    readinweb_modules
 
 # Definir nome do título do servidor
 Para definir o nome do título do servidor, deve-se editar o arquivo `/path/to/tomcat/sakai/default.sakai.properties`.
