@@ -21,6 +21,7 @@ E também deve-se atualizar com o do banco de dados, as seguintes tabelas:
 
 # Definir nome do título do servidor
 Para definir o nome do título do servidor, deve-se editar o arquivo `/path/to/tomcat/sakai/default.sakai.properties`.
+Também deve ser adicionado ao `/path/to/tomcat/bin/setenv.sh` uma nova flag `-Dsakai.home=/path/to/tomcat/sakai` e deve renomear o seguinte arquivo `/path/to/tomcat/sakai/default.sakai.properties` para `/path/to/tomcat/sakai/sakai.properties`
 
 # Autoredirecionamento da url padrao
 Para ir para /portal automaticamente.
