@@ -66,7 +66,7 @@ Para a instalação do Tomcat:
 
 * Criar um arquivo chamado setenv.sh contendo os seguinte código para que o Java tenha capacidade de rodar a aplicação sakai (o código alocará recursos da máquina em um tamanho maior do que o padrão e também definará a língua e região).
 
-`export JAVA_OPTS="-server -Xmx1028m -XX:MaxPermSize=320m -Dorg.apache.jasper.compiler.Parser.STRICT_QUOTE_ESCAPING=false -Djava.awt.headless=true -Dcom.sun.management.jmxremote" -Duser.language=pt -Duser.region=BR`
+`export JAVA_OPTS="-server -Xmx1028m -XX:MaxPermSize=320m -Dorg.apache.jasper.compiler.Parser.STRICT_QUOTE_ESCAPING=false -Djava.awt.headless=true -Dcom.sun.management.jmxremote -Duser.language=pt -Duser.region=BR"`
 
 * Editar o aquvios conf/catalina.properties
 Adicionar o seguinte na linha que começa com "common.loader=..."
